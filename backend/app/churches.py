@@ -119,7 +119,7 @@ IMAGE_SLOTS = {
 
 # What each section slide is titled. Data, not pixels.
 DEFAULT_LABELS = {
-    "prayer": "Pastoral Prayer",
+    "prayer": "Prayers of the People",
     "offering": "Offering",
     "concerns": "Joys and Concerns",
     "announcements": "Announcements",
