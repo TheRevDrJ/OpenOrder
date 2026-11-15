@@ -118,8 +118,13 @@ IMAGE_SLOTS = {
 }
 
 # What each section slide is titled. Data, not pixels.
+# ⭐ "Pastoral Prayer" is the default because it is what the large majority of
+# churches call this moment. A congregation where someone other than the preacher
+# leads it may well call it "Prayers of the People" — that is a per-church
+# `labels.prayer` override in its own church.json, NOT a change to this default.
+# @decision:gold 2026-11-14
 DEFAULT_LABELS = {
-    "prayer": "Prayers of the People",
+    "prayer": "Pastoral Prayer",
     "offering": "Offering",
     "concerns": "Joys and Concerns",
     "announcements": "Announcements",
