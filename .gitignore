@@ -10,6 +10,8 @@ rules_project-history.md
 STATE.md
 STATE-history.md
 core_principles.md
+# A letter from one working session to the next, on another machine.
+handoff.md
 # The bug tracker is private in EVERY repo, public or not.
 # Ignored BEFORE the files were created, never retrofitted.
 docs/bugs.json
